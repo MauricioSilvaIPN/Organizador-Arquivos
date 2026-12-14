@@ -94,6 +94,7 @@ public class DirOrganization
             destinyPath = finalPath;
             IdentifyFile();
             Console.WriteLine($"Seus arquivos dentro da pasta {finalPath}, já foram organizados em suas respectivas pastas conforme extensão dos arquivos");
+            Console.WriteLine("Fim do Programa");
         }
     }
 #endregion
