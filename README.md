@@ -8,7 +8,7 @@ O programa não possui muitas extensões, mas vai para seus respectivos diretór
 2. Clique em Download Zip
 3. Descompacte o arquivo
 4. Após descompactar garante que você está na pasta do projeto **/Organizador-Arquivos-master** ou **/Organizador-Arquivos**
-5. Rode-o na sua máquina com o seguinte comando: dotnet run (garanta que você tenha a versão 10 ou superior do .NET instalada)
+5. Rode-o na sua máquina com o seguinte comando: ```dotnet run``` (garanta que você tenha a versão 10 ou superior do .NET instalada)
 
 Rodando o código ele irá pedir que você insira um caminho válido<br>
 o caminho precisa estar no formato correto para que dentro dessa pasta ele faça a organização<br>
