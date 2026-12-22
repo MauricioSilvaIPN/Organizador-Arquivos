@@ -15,7 +15,7 @@ o caminho precisa estar no formato correto para que dentro dessa pasta ele faça
 dos arquivos conforme suas respectivas extensões, o formato precisa estar mais ou menos parecido com:<br>
 
 ### Linux:
-**\home\nome-do-usuario\pasta-escolhida**
+**/home/nome-do-usuario/pasta-escolhida**
 
 ### Windows:
 **C:\Users\nome-do-usuário\pasta-escolhida**
